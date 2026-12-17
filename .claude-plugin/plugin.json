@@ -3,8 +3,6 @@
   "version": "0.1.3",
   "description": "RunAPI Volcengine Lip Sync skill for Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents",
   "skills": [
-    {
-      "path": "skills/volcengine-lip-sync/SKILL.md"
-    }
+    "./skills/volcengine-lip-sync"
   ]
 }
